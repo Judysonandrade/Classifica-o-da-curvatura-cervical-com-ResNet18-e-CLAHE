@@ -1,0 +1,39 @@
+{
+  "paths": {
+    "images_zip": "data/raw/datasets-PNG.zip",
+    "labels": "data/raw/datasets.xlsx",
+    "processed_dir": "data/processed",
+    "output_dir": "outputs",
+    "report_dir": "docs",
+    "weights": null
+  },
+  "preparation": {
+    "size": 160,
+    "seed": 42,
+    "folds": 7,
+    "clahe_clip": 2.0,
+    "clahe_grid": 8
+  },
+  "training": {
+    "epochs": 150,
+    "patience": 25,
+    "lr": 0.001,
+    "weight_decay": 0.01,
+    "batch_size": 32,
+    "head_batch_size": 128,
+    "threads": 6,
+    "seeds": [42, 43, 44],
+    "device": "auto",
+    "bootstrap": 2000,
+    "bootstrap_seed": 123
+  },
+  "report": {
+    "author": "Judyson Andrade Justino",
+    "course": "ECT3695 - APRENDIZADO PROFUNDO (DEEP LEARNING)",
+    "city": "Natal - RN",
+    "date": "15 de dezembro de 2026",
+    "title": "Classificação da Curvatura Cervical",
+    "subtitle": "Avaliação do realce CLAHE com representações profundas da ResNet18",
+    "dpi": 220
+  }
+}
