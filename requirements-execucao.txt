@@ -1,0 +1,9 @@
+# Ambiente efetivamente usado para treinamento local. PDF gerado no runtime auxiliar com ReportLab.
+torch==2.15.0
+torchvision==0.29.2
+numpy==2.1.3
+pandas==2.2.3
+openpyxl==3.1.5
+opencv-python==4.12.0.88
+scikit-learn==1.5.2
+Pillow==11.1.0
